@@ -1,0 +1,31 @@
+Package: gart
+Type: Package
+Title: Generative Art
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Garth", "Tarr",
+      email = "garth.tarr@gmail.com",
+      role = c("aut", "cre"),
+      comment = c(ORCID = "0000-0002-6605-7478")
+    )
+  )
+Description: Create Schotter-style generative art plots using 'ggplot2'.
+    Inspired by Georg Nees' 1968 artwork 'Schotter', the package provides
+    functions to generate grids of shapes (squares, hexagons, triangles)
+    with configurable disorder profiles, colour gradients, and fill colours.
+License: MIT + file LICENSE
+Imports:
+    dplyr,
+    ggplot2,
+    scales,
+    tibble
+Suggests:
+    knitr,
+    quarto,
+    rmarkdown
+VignetteBuilder: quarto
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
